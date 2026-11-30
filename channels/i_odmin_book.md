@@ -10,6 +10,24 @@
 
 
 ---
+### 2026-11-30 08:52 — Сообщение #4737 ([ссылка](https://t.me/i_odmin_book/4737))
+
+Bash скрипт оповещения по email об остатке дискового пространства менее 10%
+
+
+#!/bin/bash
+used=`df -hl / | awk {'print $4'} | grep "%"`
+used=${used/\%/}
+if [ $used -gt 90 ];
+then
+echo "Attention! Available space less than 10%. Used space = $used"% | mail -s "DISK ALERT" <a href="mailto:user@host.com">user@host.com</a>
+fi
+
+
+📲 Мы в Max
+
+👉 @i_odmin_book
+
 ### 2026-11-26 09:50 — Сообщение #4736 ([ссылка](https://t.me/i_odmin_book/4736))
 
 🖥 Bash скрипт проверки существования файла, каталога, пользователя
