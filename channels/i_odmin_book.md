@@ -10,6 +10,57 @@
 
 
 ---
+### 2026-12-09 10:01 — Сообщение #4751 ([ссылка](https://t.me/i_odmin_book/4751))
+
+Инструменты и утилиты Windows
+
+calc Калькулятор
+chkdsk Проверка диска
+charmap Карта символов
+cleanmgr Clean Manager — утилита очистки диска
+clipbrd Средство просмотра буфера обмена (недоступно после Windows XP)
+comp Сравнить файлы
+colorcpl Управление цветом
+cttune Настройщик ClearType
+dxdiag Поиск и устранение неисправностей Direct X
+eudcedit Редактор персональных данных
+fonts Шрифты
+fsquirt Мастер переноса данных Bluetooth
+ftp MS-DOS FTP
+iexplore Internet Explorer
+joy.cpl Игровые контроллеры
+label Серийный номер тома для C:
+magnify Лупа Windows
+microsoft-edge:// Edge
+migwiz Мастер переноса — инструмент переноса файлов и настроек
+mrt Инструмент для удаления вредоносного ПО
+msiexec Информация об установщике Windows
+msinfo32 Информация о системе
+mspaint Paint
+narrator Диктор
+powershell Powershell
+shrpubw Мастер создания общих папок
+sigverif Инструмент проверки подписи файлов
+sndvol Регулирование громкости
+snippingtool Ножницы / Инструменты для создания скриншотов
+stikynot Липкие заметки
+utilman Настройки диктора
+verifier Утилита Driver Verifier Utility
+was Контакты
+wf.msc Брандмауэр Windows с расширенной безопасностью
+wfs Факс и сканирование Windows
+wiaacmgr Сканер
+winver Версия Windows (Проверьте версию Windows)
+wmplayer Windows Media Player
+write WordPad
+xpsrchvw XPS Viewer
+winword Word
+Word /safe Безопасный режим Word
+
+📲 Мы в Max
+
+👉 @i_odmin_book
+
 ### 2026-12-08 11:41 — Сообщение #4750 ([ссылка](https://t.me/i_odmin_book/4750))
 
 🌐 Как перестроить таблицу маршрутизации так, чтобы никто не заметил
