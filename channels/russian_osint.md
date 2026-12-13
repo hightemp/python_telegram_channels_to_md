@@ -79442,6 +79442,8 @@ BTC.com также приняли все необходимые меры для 
 
 🔲 МЕНЮ
 
+⚡️Второй оперативный канал новостей — https://t.me/ib_digestik
+
 👻 Max — https://max.ru/russian_osint
 
 ⚡️ Лаборатория OSINT  — https://t.me/russian_osint_lab (исследования, инструменты, гайды)
