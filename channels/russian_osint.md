@@ -5,12 +5,6 @@
 > 🚀Лаборатория OSINT
 > @russian_osint_lab
 > 
-> 🤝Реклама
-> @russian_osint_pr
-> 
-> Через биржу:
-> https://telepost.pro/ch/id1554
-> 
 > 📲Связь
 > @russian_osint_bot
 > 
