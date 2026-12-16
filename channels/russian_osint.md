@@ -7,9 +7,6 @@
 > 
 > 📲Связь
 > @russian_osint_bot
-> 
-> 👉MAX (резерв)
-> https://max.ru/russian_osint
 
 Источник: https://t.me/Russian_OSINT
 

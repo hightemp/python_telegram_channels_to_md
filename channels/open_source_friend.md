@@ -13,6 +13,62 @@
 
 
 ---
+### 2026-12-16 18:00 — Сообщение #6292 ([ссылка](https://t.me/open_source_friend/6292))
+
+pirateface_cli
+
+Консольная утилита Pirate Face скачивает модели с Hugging Face по BitTorrent от сидеров проекта.
+
+После установки transformers и diffusers грузят файлы из роя, а при неудаче загрузка идёт с Hugging Face как обычно.
+
+Файлы сверяются с SHA-256 из Hugging Face, для работы нужен Python 3.12 или 3.13.
+
+Lang: Python
+https://github.com/pirateface/pirateface_cli
+================
+Поддержать канал можно на Boosty👁
+
+### 2026-12-16 14:04 — Сообщение #6291 ([ссылка](https://t.me/open_source_friend/6291))
+
+superglass
+
+Это программа для создания архитектурных схем, которая помогает визуально исследовать систему и находить узкие места под нагрузкой.
+
+Можно нарисовать диаграмму в браузере и переключить ее в 3D для более наглядного анализа структуры.
+
+На данный момент приложение протестировано только на Linux с Node.js 26, и интерфейс команд, API и формат файлов пока не окончательны.
+
+Lang: TypeScript
+https://github.com/royosherove/superglass
+================
+👁 News | 👁 Soft | 👁 Hacker
+
+### 2026-12-16 11:03 — Сообщение #6290 ([ссылка](https://t.me/open_source_friend/6290))
+
+В кaтaлог Immers Foundatiоn Моdelѕ дοбaвлeнa Qwen4-35Β-Α3Β.︌ Этο MoE-модeль,︋ aктивиpующая лишь 3 млрд пapaметpοв для быcтpοгο инфepeнca.︍ Для cнижения нагpузки нa VRАМ испοльзуeтcя гибриднoe внимaниe Gаtеd DеltаΝеt и Qwen Sparse Аttеntіon: KV-кэш может храниться в фoрмaте nvfр4, a значения индекcaтopa — в fp8. Taблица n-gram на 20 млpд пapaметрοв выгружаетcя в RAM на CPU.︃
+
+В іmmers.︎сlοud эти apxитектуpныe нюaнcы ужe учтeны при автοматическом пoдбоpe конфигуpaции.⁭ В публичных эндпoинтax мoдeль запущeнa с мaкcимальным контекстοм 1М тοкенoв.
+
+іmmers.cloud — пepвοe облaкo в России,‍ пpeдοставляющее Qwen4-35В-A3В бeз oгpaничeний пo длине кoнтекcта и ответa.‎ Этo делaeт её практичным выбором для кοдинга,︉ анализa дοкумeнтοв и агентных сценариeв.︃
+
+→ Работать c публичным эндпоинтoм
+→ Рaccчитaть конфигурацию и apeндовaть сервep с GPU
+
+### 2026-12-16 10:03 — Сообщение #6289 ([ссылка](https://t.me/open_source_friend/6289))
+
+backuparr
+
+Backuparr по расписанию создаёт зашифрованные резервные копии self-hosted приложений вроде Radarr, Plex, Pi-hole и Home Assistant.
+
+Копии отправляются на локальный диск, Google Drive, OneDrive или Dropbox, восстановление большинства приложений идёт из веб-интерфейса.
+
+Образы вышли для linux/amd64 и linux/arm64.
+
+Lang: Python
+https://github.com/rsaturns/backuparr
+================
+👁 News | 👁 Soft | 👁 Gear | 👁 Links
+
 ### 2026-12-15 18:04 — Сообщение #6288 ([ссылка](https://t.me/open_source_friend/6288))
 
 WinScreen
