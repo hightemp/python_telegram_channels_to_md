@@ -10,6 +10,56 @@
 
 
 ---
+### 2026-12-26 12:23 — Сообщение #4772 ([ссылка](https://t.me/i_odmin_book/4772))
+
+Полезные  Bash скрипты для Linux
+
+Автоматическое резервное копирование
+Этот скрипт создает резервную копию указанной директории и сохраняет ее в архиве с меткой времени. Это полезно для регулярного создания резервных копий данных.
+
+
+#!/bin/bash
+SOURCE_DIR="/path/to/source"
+BACKUP_DIR="/path/to/backup"
+TIMESTAMP=$(date +"%Y%m%d%H%M%S")
+tar -czvf "$BACKUP_DIR/backup_$TIMESTAMP.tar.gz" "$SOURCE_DIR"
+echo "Backup completed successfully! 🎉"
+
+
+Очистка временных файлов
+Этот скрипт удаляет все временные файлы старше 7 дней из указанной директории. Это помогает поддерживать чистоту в системе и освобождать место на диске.
+
+
+#!/bin/bash
+TEMP_DIR="/path/to/temp"
+find "$TEMP_DIR" -type f -mtime +7 -exec rm -f {} \;
+echo "Temporary files older than 7 days have been deleted 🧹"
+
+
+Автоматическое обновление системы
+Этот скрипт обновляет систему, устанавливая все доступные обновления. Это полезно для поддержания системы в актуальном состоянии.
+
+
+#!/bin/bash
+sudo apt update && sudo apt upgrade -y
+echo "System updated successfully! 🔄"
+
+
+Проверка доступности веб-сайта
+Этот скрипт проверяет доступность указанного веб-сайта и отправляет уведомление, если сайт недоступен. Это полезно для мониторинга состояния веб-сайтов.
+
+
+#!/bin/bash
+URL="http://example.com"
+if ! curl -s --head "$URL" | grep "200 OK" > /dev/null; then
+  echo "Website $URL is down! 🚨"
+fi
+
+
+📲 Мы в Max
+
+👉 @i_odmin_book
+
 ### 2026-12-25 14:52 — Сообщение #4771 ([ссылка](https://t.me/i_odmin_book/4771))
 
 Пришло время взглянуть на сети трезво 🤩
